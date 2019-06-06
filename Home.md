@@ -1,3 +1,5 @@
+
+***
 // timeline
 ## Work and Education
 Dec 2012 to Now： Product Leader @Z.R.E.Y Co., LTD.
@@ -11,3 +13,4 @@ Python：9
 Coffee：7
 Lua：6
 Linux：6
+***
